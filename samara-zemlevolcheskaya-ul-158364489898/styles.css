@@ -14,6 +14,13 @@
   --accent: #B2542F;
   --accent-ink: #8E3F22;
   --accent-soft: #F3E7E1;
+  --on-ink: #FFFFFF;
+  --btn-bg: #1E1F22;
+  --btn-bg-hover: #000000;
+  --map-bg: #EDEBE5;
+  --attr-bg: rgba(255, 255, 255, .82);
+  --h-font: inherit;
+  --h-tracking: -.015em;
   --radius-sm: 10px;
   --radius: 14px;
   --radius-lg: 18px;
@@ -40,7 +47,7 @@ body {
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 h1, h2, h3, p, ul, figure { margin-top: 0; }
-h1, h2, h3 { letter-spacing: -.015em; }
+h1, h2, h3 { font-family: var(--h-font, inherit); letter-spacing: var(--h-tracking, -.015em); }
 
 .wrap { width: min(var(--max), 100% - 32px); margin-inline: auto; }
 
@@ -172,8 +179,8 @@ h1, h2, h3 { letter-spacing: -.015em; }
   cursor: pointer;
   transition: background-color .15s ease, border-color .15s ease, color .15s ease;
 }
-.btn-primary { background: var(--ink); color: #FFFFFF; }
-.btn-primary:hover { background: #000000; }
+.btn-primary { background: var(--btn-bg, var(--ink)); color: var(--on-ink, #FFFFFF); }
+.btn-primary:hover { background: var(--btn-bg-hover, #000000); }
 .btn:active { transform: translateY(1px); }
 .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
 .btn-ghost:hover { border-color: var(--ink-soft); }
@@ -418,7 +425,7 @@ h1, h2, h3 { letter-spacing: -.015em; }
   font-weight: 600;
   transition: border-color .15s ease, background-color .15s ease;
 }
-.map-card:hover .map-cta { border-color: var(--ink-soft); background: #FFFFFF; }
+.map-card:hover .map-cta { border-color: var(--ink-soft); background: var(--surface); }
 
 /* Интерактивная карта */
 .map-card--live {
@@ -435,7 +442,7 @@ h1, h2, h3 { letter-spacing: -.015em; }
   position: relative;
   height: 320px;
   overflow: hidden;
-  background: #EDEBE5;
+  background: var(--map-bg, #EDEBE5);
 }
 @media (min-width: 720px) { .map-canvas { height: 380px; } }
 .map-layer {
@@ -461,7 +468,7 @@ h1, h2, h3 { letter-spacing: -.015em; }
   margin: -9px 0 0 -9px;
   border-radius: 50%;
   background: var(--accent);
-  border: 3px solid #FFFFFF;
+  border: 3px solid var(--surface, #FFFFFF);
   box-shadow: 0 0 0 2px rgba(30, 31, 34, .3), 0 1px 4px rgba(0, 0, 0, .25);
   pointer-events: none;
 }
@@ -494,7 +501,7 @@ h1, h2, h3 { letter-spacing: -.015em; }
   bottom: 8px;
   font-size: 10.5px;
   color: var(--muted);
-  background: rgba(255, 255, 255, .82);
+  background: var(--attr-bg, rgba(255, 255, 255, .82));
   padding: 1px 5px;
   border-radius: 4px;
   pointer-events: none;
@@ -629,8 +636,8 @@ h1, h2, h3 { letter-spacing: -.015em; }
     z-index: 50;
     min-height: 52px;
     border-radius: 12px;
-    background: var(--ink);
-    color: #FFFFFF;
+    background: var(--btn-bg, var(--ink));
+    color: var(--on-ink, #FFFFFF);
     font-size: 16px;
     font-weight: 600;
     text-decoration: none;
