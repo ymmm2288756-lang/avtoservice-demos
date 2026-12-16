@@ -299,14 +299,22 @@
       <div class="map-block">
         <h3 class="map-title">Как нас найти</h3>
         
-        
-        <a class="map-card" href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener" aria-label="Открыть Мокко на карте">
-          <img src="https://static-maps.yandex.ru/1.x/?lang=ru_RU&amp;ll=37.614798,55.773088&amp;z=16&amp;size=650,340&amp;l=map&amp;pt=37.614798,55.773088,pm2rdm" alt="Карта: Мокко, Садовая-Самотёчная ул., 8, Москва" loading="lazy" width="650" height="340">
-          <span class="map-cta">
+        <div class="map-card map-card--live" data-map data-lat="55.773088" data-lon="37.614798" data-zooms="16,17,18" data-radius="3" aria-label="Карта: Мокко, Садовая-Самотёчная ул., 8, Москва">
+          <div class="map-canvas" data-canvas>
+            <div class="map-layer" data-layer></div>
+          </div>
+          <div class="map-ui">
+            <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
+            <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+          </div>
+          <a class="map-cta" href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener">
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             Открыть на карте
-          </span>
-        </a>
+          </a>
+          <span class="map-attr">© 2ГИС</span>
+        </div>
+        <p class="map-hint">Карту можно листать: тяните пальцем или мышью, масштаб — кнопками «+» и «−», колесом или двойным кликом.</p>
+        
         
         <p class="map-note">
           <a href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
@@ -340,7 +348,7 @@
   <a class="float-call" href="tel:+79584956503" aria-label="Позвонить по телефону +7 (958) 495-65-03">
     <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
     Позвонить</a>
-  
+  <script src="map.js" defer></script>
   <script src="links.js" defer></script>
 </body>
 </html>
