@@ -848,10 +848,16 @@ strong { font-weight: 500; }
     pointer-events: none;
   }
   html.has-js .actionbar.is-visible { transform: translateY(0); opacity: 1; pointer-events: auto; }
-  .actionbar .btn { flex: 1 1 auto; min-height: 48px; padding: 0 12px; font-size: 14px; gap: 7px; }
+  .actionbar .btn { flex: 1 1 auto; min-height: 48px; padding: 0 12px; font-size: 14px; gap: 7px; white-space: nowrap; }
   .actionbar .btn-primary { flex: 1 1 58%; }
   .actionbar .btn-quiet { flex: 0 0 auto; }
   .actionbar .ico { width: 16px; height: 16px; }
+}
+@media (max-width: 359px) {
+  .actionbar { gap: 6px; padding-inline: 12px; }
+  .actionbar .btn { padding: 0 8px; font-size: 13px; gap: 5px; }
+  .actionbar .btn-primary { flex: 1 1 auto; }
+  .actionbar .btn-quiet { padding: 0 10px; }
 }
 
 @media (max-width: 479px) {
