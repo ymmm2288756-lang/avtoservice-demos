@@ -350,6 +350,38 @@ h1, h2, h3 { font-family: var(--h-font, inherit); letter-spacing: var(--h-tracki
   font-size: 13px;
   color: var(--muted);
 }
+.review-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--ink);
+}
+.review-avatar {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent-soft, var(--surface2, var(--bg)));
+  color: var(--accent-ink, var(--accent));
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.review-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.review-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  font-size: 13px;
+  color: var(--muted);
+}
+.review-date { white-space: nowrap; }
 .review-rating {
   display: inline-flex;
   align-items: center;
