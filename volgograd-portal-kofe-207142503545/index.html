@@ -1,14 +1,20 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="place" data-radius="sharp" data-buttons="solid" data-motion data-font="source-onest">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="googlebot" content="noindex, nofollow">
-  <meta name="description" content="Портал Кофе в Волгограде, ул. 70-летия Победы, 21, Волгоград. Телефон +7 (995) 089-11-73. Режим работы: Пн–Вс: 09:00–21:30.">
-  <title>Портал Кофе — кофейня в Волгограде: адрес, часы работы и отзывы</title>
-  <link rel="stylesheet" href="styles.css">
-  <style>:root{--bg:#f9f6f1;--surface:#fefdfb;--surface-2:#f4f0e6;--ink:#23201a;--ink-soft:#454036;--muted:#726c5f;--line:#e5e0d7;--line-strong:#d1cabd;--accent:#827227;--accent-ink:#625618;--accent-soft:#f6f2e0;--on-ink:#FFFFFF;--btn-bg:#827227;--btn-bg-hover:#625618;--map-bg:#edeae3;--attr-bg:rgba(255, 255, 255, .86);--h-font:'Palatino Linotype', 'Book Antiqua', Georgia, serif;--h-tracking:0;--radius-sm:3px;--radius:8px;--radius-lg:12px;}</style>
+  <meta name="page-type" content="place">
+  <meta name="page-kind" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#e3ded6">
+  <meta name="description" content="Портал Кофе в Волгограде, ул. 70-летия Победы, 21, Волгоград. Телефон +7 (995) 089-11-73. Режим работы: Пн-Вс: 09:00-21:30.">
+  <title>Портал Кофе, кофейня в Волгограде: адрес, часы работы и отзывы</title>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="coffee.css">
+  <style>:root{--bg:#e3ded6;--surface:#d9d4cc;--surface-2:#d8d4cf;--ink:#231f1b;--ink-soft:#46433f;--muted:#5d5c5a;--line:#cac6be;--line-strong:#b1ada7;--accent:#3f4f6b;--accent-ink:#ffffff;--accent-soft:#cfcdc9;--accent-text:#3f4f6b;--on-ink:#ffffff;--btn-bg:#3f4f6b;--btn-bg-hover:#36445c;--map-bg:#d1ccc5;--attr-bg:rgba(255,253,248,.88);--h-font:inherit;--h-tracking:0;--radius-sm:0px;--radius:2px;--radius-lg:2px;}</style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,354 +41,416 @@
 }
   </script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+
   <div class="demo-bar" role="note"><strong>Демо-концепт.</strong> Не официальный сайт кофейни. Удалим по первой просьбе.</div>
 
-  <header class="top">
-    <div class="wrap top-inner">
-      <div class="brand">
-        <p class="brand-name">Портал Кофе</p>
-        <p class="brand-city">Волгоград</p>
-      </div>
-      <nav class="top-nav" aria-label="Разделы страницы">
-        <a href="#services">Меню и цены</a>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top">
+        <span class="brand-name">Портал Кофе</span>
+        <span class="brand-city">Волгоград</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#menu">Меню</a>
         <a href="#photos">Фото</a>
         <a href="#reviews">Отзывы</a>
-        <a href="#contacts">Контакты</a>
+        <a href="#visit">Как добраться</a>
       </nav>
-      
-      <a class="top-phone" href="tel:+79950891173">
+      <div class="head-actions">
+        <a class="head-phone" href="tel:+79950891173">+7 (995) 089-11-73</a>
+        <a class="btn btn-primary head-cta" href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+          <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+        </a>
+      </div>
+      <a class="head-phone-mobile" href="tel:+79950891173" aria-label="Позвонить по телефону +7 (995) 089-11-73">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-        <span>+7 (995) 089-11-73</span>
       </a>
-      
     </div>
   </header>
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        
-        <p class="chip">
-          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-          <span>★ 4,9 · 39 отзывов</span>
-        </p>
-        
-        <h1>Портал Кофе — кофейня в Волгограде</h1>
-        <p class="lead">Режим работы: Пн–Вс: 09:00–21:30. Телефон +7 (995) 089-11-73.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="tel:+79950891173">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-            Позвонить: +7 (995) 089-11-73</a>
-          <a class="btn btn-ghost" href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Маршрут</a>
+  <main id="main">
+    <section class="hero" data-enter aria-labelledby="hero-h">
+      
+      <figure class="hero-photo">
+        <img src="img/01.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 1" fetchpriority="high" decoding="async">
+      </figure>
+      
+      <div class="wrap hero-body">
+        <div class="hero-main">
+          <h1 id="hero-h">Портал Кофе: кофейня в Волгограде</h1>
+          <p class="hero-lead">ул. 70-летия Победы, 21</p>
         </div>
-        <ul class="hero-meta">
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span>ул. 70-летия Победы, 21, Волгоград</span>
-          </li>
+        <div class="hero-aside">
           
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-            <span>Пн–Вс: 09:00–21:30</span>
-          </li>
+          <p class="hero-rating">
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <strong>4,9</strong>
+            <span>39 отзывов</span>
+          </p>
+          
+          <a class="btn btn-primary hero-cta" href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" data-place="visit" aria-labelledby="visit-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="visit-h">Как нас найти</h2>
+        </div>
+        <p class="type-moment"><a href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">ул. 70-летия Победы, 21</a></p>
+        <div class="visit-grid">
+          <div class="visit-panel">
+            <div class="visit-row">
+              <span class="t-label">Адрес</span>
+              <address class="visit-address">ул. 70-летия Победы, 21, Волгоград</address>
+            </div>
+            <div class="visit-row">
+              <span class="t-label">Часы работы</span>
+              <ul class="hours-list">
+                <li>Пн-Вс: 09:00-21:30</li>
+              </ul>
+            </div>
+            
+            <div class="visit-row">
+              <span class="t-label">Телефон</span>
+              <a class="visit-phone" href="tel:+79950891173">+7 (995) 089-11-73</a>
+            </div>
+            
+            <p class="visit-link-row">
+              <a class="link" href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">Маршрут на Яндекс Картах
+                <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+              </a>
+            </p>
+          </div>
+          
+          <div class="visit-map">
+            
+            <div class="map-card map-card--live" data-map data-lat="48.625779" data-lon="44.409009" data-zooms="16,17,18" data-radius="2" aria-label="Карта: Портал Кофе, ул. 70-летия Победы, 21, Волгоград">
+              <div class="map-canvas" data-canvas>
+                <div class="map-layer" data-layer></div>
+              </div>
+              <div class="map-ui">
+                <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
+                <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+              </div>
+              <a class="map-cta" href="https://yandex.ru/maps/org/207142503545/" target="_blank" rel="noopener">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Открыть на карте
+              </a>
+              <span class="map-attr">© 2ГИС</span>
+            </div>
+            <p class="map-hint">Карту можно листать: тяните пальцем или мышью, Масштаб меняется кнопками «+» и «−», колесом или двойным кликом.</p>
+            
+            
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section about" id="about" aria-labelledby="about-h">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2 id="about-h">О кофейне</h2>
+          <p class="about-text">Кофейня «Портал Кофе» находится по адресу ул. 70-летия Победы, 21, Волгоград, и работает ежедневно с 09:00 до 21:30. Здесь можно взять кофе с собой и прийти с собакой. Телефон: +7 (995) 089-11-73.</p>
+          
+          <ul class="feature-list">
+            <li>Кофе с собой</li><li>Можно с собакой</li>
+          </ul>
+          
+        </div>
+        
+        <figure class="about-photo photo-frame">
+          <img src="img/02.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 2" loading="lazy" decoding="async">
+        </figure>
+        
+      </div>
+    </section>
+    
+
+    
+    <section class="section menu-section" id="menu" aria-labelledby="menu-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <h2 id="menu-h">Меню и цены</h2>
+          <p class="section-note">12 позиций</p>
+        </div>
+        <ul class="menu-list menu-list--two">
+          
+          <li><span class="price-name">Айс капучино хмельной маршмеллоу</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
+          
+          <li><span class="price-name">Горячий шоколад малины мята</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
+          
+          <li><span class="price-name">Капучино мед и специи</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
+          
+          <li><span class="price-name">Круассан с лососем и Соусом песто</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">350 ₽</span></li>
+          
+          <li><span class="price-name">Круассан с ветчиной и дижонской горчицей</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">320 ₽</span></li>
+          
+          <li><span class="price-name">Сырники с черникой</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">300 ₽</span></li>
+          
+          <li><span class="price-name">Сырники с бананом</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">320 ₽</span></li>
+          
+          <li><span class="price-name">Раф груша клюква апельсин</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
+          
+          <li><span class="price-name">Фисташковый холодный кофе</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
+          
+          <li><span class="price-name">Персиковый айс Спаниш</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
+          
+          <li><span class="price-name">Раф арахисовая бомба</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
+          
+          <li><span class="price-name">Капучино персиковый попкорн</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">400 ₽</span></li>
           
         </ul>
       </div>
-      
-      <figure class="hero-photo">
-        <img src="img/01.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 1" width="1200" height="900" fetchpriority="high">
-      </figure>
-      
-    </div>
-  </section>
+    </section>
+    
 
-  
-  <section class="section" id="photos">
-    <div class="wrap">
-      <p class="eyebrow">Фото</p>
-      <h2>Кофе и интерьер</h2>
-      <div class="gallery">
-        <img src="img/02.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 2" loading="lazy" width="800" height="600"><img src="img/03.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 3" loading="lazy" width="800" height="600"><img src="img/04.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 4" loading="lazy" width="800" height="600"><img src="img/05.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 5" loading="lazy" width="800" height="600"><img src="img/06.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 6" loading="lazy" width="800" height="600">
-      </div>
-      <p class="gallery-note">Фотографии кофейни.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="about">
-    <div class="wrap">
-      <p class="eyebrow">О кофейне</p>
-      <h2>Портал Кофе в Волгограде</h2>
-      <p class="about-text">Кофейня «Портал Кофе» находится по адресу ул. 70-летия Победы, 21, Волгоград, и работает ежедневно с 09:00 до 21:30. Здесь можно взять кофе с собой и прийти с собакой. Телефон: +7 (995) 089-11-73.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="why">
-    <div class="wrap">
-      <p class="eyebrow">Особенности</p>
-      <h2>Что есть в кофейне</h2>
-      <ul class="points">
-        <li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Кофе с собой</span></li><li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Можно с собакой</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="services">
-    <div class="wrap">
-      <p class="eyebrow">Меню</p>
-      <h2>Меню и цены</h2>
-      <ul class="price-list">
-        <li><span class="price-name">Айс капучино хмельной маршмеллоу</span><span class="price-value">400 ₽</span></li><li><span class="price-name">Горячий шоколад малины мята</span><span class="price-value">400 ₽</span></li><li><span class="price-name">Капучино мед и специи</span><span class="price-value">400 ₽</span></li><li><span class="price-name">Круассан с лососем и Соусом песто</span><span class="price-value">350 ₽</span></li><li><span class="price-name">Круассан с ветчиной и дижонской горчицей</span><span class="price-value">320 ₽</span></li><li><span class="price-name">Сырники с черникой</span><span class="price-value">300 ₽</span></li><li><span class="price-name">Сырники с бананом</span><span class="price-value">320 ₽</span></li><li><span class="price-name">Раф груша клюква апельсин</span><span class="price-value">400 ₽</span></li><li><span class="price-name">Фисташковый холодный кофе</span><span class="price-value">400 ₽</span></li><li><span class="price-name">Персиковый айс Спаниш</span><span class="price-value">400 ₽</span></li><li><span class="price-name">Раф арахисовая бомба</span><span class="price-value">400 ₽</span></li><li><span class="price-name">Капучино персиковый попкорн</span><span class="price-value">400 ₽</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="reviews">
-    <div class="wrap">
-      <div class="reviews-head">
-        <div>
-          <p class="eyebrow">Отзывы</p>
-          <h2>Что говорят гости</h2>
-          <div class="score-box">
-            <span class="score">4,9</span>
-            <span class="score-sub">39 отзывов</span>
-          </div>
+    
+    <section class="section photos" id="photos" aria-labelledby="photos-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="photos-h">Фото кофейни</h2>
         </div>
-        <a class="reviews-link" href="https://yandex.ru/maps/org/207142503545/" target="_blank" rel="noopener">Все отзывы</a>
-      </div>
-
-      <p class="section-lead">Гости хвалят вкусный кофе, авторские напитки, десерты и круассаны, а также завтраки, которые готовят в любое время. Отмечают уютный интерьер, приветливый персонал, книги и спокойную атмосферу.</p>
-
-      
-      <ul class="review-grid">
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ПА</span>
-              <span class="review-name">Пётр А.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">28 сентября 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Очень приятная кофейня с красивым интерьером и видом из окна. Покупали матчу и горячий молочный напиток, вкус понравился, цена приемлемая. Бариста вежлива. Будем с семьёй приходить чаще.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=zszjQmziKkRWUhLj_dSya3rmw8kU-MiZW" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">АЗ</span>
-              <span class="review-name">Алина З.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">30 сентября 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Очень атмосферное место. Персонал внимательный, пространство чистое. Блюда подали быстро, продукты свежие. Драники разочаровали — переборщили с мукой, остальное очень вкусное. Хорошо для завтрака.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=yUefk5lxqhY7NV_8ilB8-5gmvwK9tDK0S" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">СП</span>
-              <span class="review-name">Семён П.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">29 августа 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Очень атмосферная кофейня. Кофе и десерты здесь вкусные: каждая кружка готовится с любовью, пенка нежная. Круассаны тоже хороши. Нравятся полки с книгами, тихая музыка и завтраки в любое время.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=7BWpCsVViac3EYiWgak2C6yrYKUNL9" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">СШ</span>
-              <span class="review-name">Софья Ш.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">3 сентября 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Уютное место, оформлено со вкусом, хороший выбор кофе и десертов, цены не низкие, но и не выше, чем в похожих кофейнях. Не спец в кофе, но здесь точно не плохое. Перед входом фонтан со скамейками.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=CB2Oc7IN9mt_FB2avVkYwA02OpjZe_" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ПВ</span>
-              <span class="review-name">Павел В.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">29 июня 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Были в новой кофейне в ЖК Колизей. Персонал очень приветливый, интерьер красивый, кофе очень хороший. Попробовали тортики — вкусные, свежие, куски большие. Ещё здесь можно полноценно позавтракать.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=jOmMcKHamVK1ax73JfQi4aGNAcRAQLwS" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ЕК</span>
-              <span class="review-name">Евгения К.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">29 августа 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Моти очень понравились, пробовала все вкусы. Их много, просто не все на витрине, а бариста рассказывают, какие ещё есть. Кофе качественный, зерно на виду. Недавно начали варить фильтр.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=Pufvw7is4VFzO8HgmHRf8vO3xm22yFf3" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-      </ul>
-      
-    </div>
-  </section>
-  
-
-  <section class="section section-alt" id="contacts">
-    <div class="wrap">
-      <p class="eyebrow">Контакты</p>
-      <h2>Адрес, часы работы и телефон</h2>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <span class="contact-label">Адрес</span>
-          <p class="contact-value">ул. 70-летия Победы, 21, Волгоград</p>
-          <a class="contact-link" href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Часы работы</span>
-          <p class="contact-value">Пн–Вс: 09:00–21:30</p>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Телефон</span>
-          <p class="contact-value"><a href="tel:+79950891173">+7 (995) 089-11-73</a></p>
+        <div class="photo-wall photo-wall--quad">
           
-          <span class="contact-note">Позвоните — ответим на вопросы.</span>
+          <figure class="wall-item photo-frame">
+            <img src="img/03.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 3" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/04.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 4" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/05.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 5" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/06.jpg" alt="Кофейня «Портал Кофе», Волгоград — фото 6" loading="lazy" decoding="async">
+          </figure>
+          
         </div>
       </div>
-      
-      <div class="map-block">
-        <h3 class="map-title">Как нас найти</h3>
-        
-        <div class="map-card map-card--live" data-map data-lat="48.625779" data-lon="44.409009" data-zooms="16,17,18" data-radius="2" aria-label="Карта: Портал Кофе, ул. 70-летия Победы, 21, Волгоград">
-          <div class="map-canvas" data-canvas>
-            <div class="map-layer" data-layer></div>
+    </section>
+    
+
+    
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-h">
+      <div class="wrap">
+        <div class="reviews-head">
+          <div>
+            <h2 id="reviews-h">Отзывы гостей</h2>
+            <p class="reviews-summary">Гости хвалят вкусный кофе, авторские напитки, десерты и круассаны, а также завтраки, которые готовят в любое время. Отмечают уютный интерьер, приветливый персонал, книги и спокойную атмосферу.</p>
           </div>
-          <div class="map-ui">
-            <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
-            <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+          <div class="rating-box">
+            
+            <span class="rating-num">4,9</span>
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <span class="rating-meta">39 отзывов на Яндекс Картах</span>
+            
+            
+            <a class="link rating-link" href="https://yandex.ru/maps/org/207142503545/" target="_blank" rel="noopener">Все отзывы
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
           </div>
-          <a class="map-cta" href="https://yandex.ru/maps/org/207142503545/" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Открыть на карте
+        </div>
+        <div class="review-grid">
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ПА</span>
+                <span class="review-name">Пётр А.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>28 сентября 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Очень приятная кофейня с красивым интерьером и видом из окна. Покупали матчу и горячий молочный напиток, вкус понравился, цена приемлемая. Бариста вежлива. Будем с семьёй приходить чаще.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=zszjQmziKkRWUhLj_dSya3rmw8kU-MiZW" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">АЗ</span>
+                <span class="review-name">Алина З.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>30 сентября 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Очень атмосферное место. Персонал внимательный, пространство чистое. Блюда подали быстро, продукты свежие. Драники разочаровали, переборщили с мукой, остальное очень вкусное. Хорошо для завтрака.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=yUefk5lxqhY7NV_8ilB8-5gmvwK9tDK0S" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">СП</span>
+                <span class="review-name">Семён П.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>29 августа 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Очень атмосферная кофейня. Кофе и десерты здесь вкусные: каждая кружка готовится с любовью, пенка нежная. Круассаны тоже хороши. Нравятся полки с книгами, тихая музыка и завтраки в любое время.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=7BWpCsVViac3EYiWgak2C6yrYKUNL9" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">СШ</span>
+                <span class="review-name">Софья Ш.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>3 сентября 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Уютное место, оформлено со вкусом, хороший выбор кофе и десертов, цены не низкие, но и не выше, чем в похожих кофейнях. Не спец в кофе, но здесь точно не плохое. Перед входом фонтан со скамейками.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=CB2Oc7IN9mt_FB2avVkYwA02OpjZe_" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ПВ</span>
+                <span class="review-name">Павел В.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>29 июня 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Были в новой кофейне в ЖК Колизей. Персонал очень приветливый, интерьер красивый, кофе очень хороший. Попробовали тортики, вкусные, свежие, куски большие. Ещё здесь можно полноценно позавтракать.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=jOmMcKHamVK1ax73JfQi4aGNAcRAQLwS" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ЕК</span>
+                <span class="review-name">Евгения К.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>29 августа 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Моти очень понравились, пробовала все вкусы. Их много, просто не все на витрине, а бариста рассказывают, какие ещё есть. Кофе качественный, зерно на виду. Недавно начали варить фильтр.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/207142503545/reviews/?reviews%5B0%5D=Pufvw7is4VFzO8HgmHRf8vO3xm22yFf3" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer class="site-foot" id="contacts">
+    <div class="wrap">
+      <div class="closing">
+        <div class="closing-copy">
+          <h2>Заходите на кофе</h2>
+          <p>Позвоните, если хотите уточнить детали: ответим на вопросы.</p>
+        </div>
+        <div class="closing-actions">
+          <a class="btn btn-primary btn-large" href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
           </a>
-          <span class="map-attr">© 2ГИС</span>
+          <a class="closing-phone" href="tel:+79950891173">+7 (995) 089-11-73</a>
         </div>
-        <p class="map-hint">Карту можно листать: тяните пальцем или мышью, масштаб — кнопками «+» и «−», колесом или двойным кликом.</p>
-        
-        
-        <p class="map-note">
-          <a href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </p>
       </div>
-      
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="cta-box">
-        <h2>Заходите на кофе</h2>
-        <p>Позвоните, если хотите уточнить детали — ответим на вопросы.</p>
-        <a class="btn btn-primary" href="tel:+79950891173">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-          Позвонить: +7 (995) 089-11-73</a>
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <p class="foot-name">Портал Кофе</p>
+          <p>Кофейня · Волгоград</p>
+          <p>ул. 70-летия Победы, 21, Волгоград</p>
+          <p><a href="tel:+79950891173">+7 (995) 089-11-73</a></p>
+        </div>
+        <div class="foot-col">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#menu">Меню и цены</a></li>
+            <li><a href="#about">О кофейне</a></li>
+            <li><a href="#photos">Фото</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#visit">Как добраться</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h3>Часы работы</h3>
+          <p>Пн-Вс: 09:00-21:30</p>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="wrap">
-      <p><strong>Портал Кофе</strong> · Волгоград · ул. 70-летия Победы, 21, Волгоград</p>
-      <p><a class="footer-phone" href="tel:+79950891173">+7 (995) 089-11-73</a></p>
-      <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
-      <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/207142503545/" target="_blank" rel="noopener">источник</a></p>
+      <div class="foot-legal">
+        <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
+        <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/207142503545/" target="_blank" rel="noopener">Яндекс Карты</a></p>
+      </div>
     </div>
   </footer>
 
-  <a class="float-call" href="tel:+79950891173" aria-label="Позвонить по телефону +7 (995) 089-11-73">
-    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-    Позвонить</a>
+  
+  <nav class="actionbar" aria-label="Быстрые действия">
+    <a class="btn btn-primary" href="https://yandex.ru/maps/?rtext=~48.625779,44.409009&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+    <a class="btn btn-quiet" href="tel:+79950891173" aria-label="Позвонить по телефону +7 (995) 089-11-73">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
+      Позвонить
+    </a>
+  </nav>
+  
+
   <script src="map.js" defer></script>
+  <script src="coffee.js" defer></script>
   <script src="links.js" defer></script>
 </body>
 </html>

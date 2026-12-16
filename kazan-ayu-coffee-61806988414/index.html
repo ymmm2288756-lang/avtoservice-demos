@@ -1,14 +1,20 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="place" data-radius="sharp" data-buttons="solid" data-motion data-font="vollkorn-nunito">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="googlebot" content="noindex, nofollow">
-  <meta name="description" content="Аю Coffee в Казани, ул. Баумана, 26, Казань. Телефон +7 (960) 060-18-98. Режим работы: Пн–Вс: 08:00–00:00.">
-  <title>Аю Coffee — кофейня в Казани: адрес, часы работы и отзывы</title>
-  <link rel="stylesheet" href="styles.css">
-  <style>:root{--bg:#1a1415;--surface:#241c1e;--surface-2:#2f2528;--ink:#f3ecee;--ink-soft:#d8cacd;--muted:#a89499;--line:#3e3235;--line-strong:#5d4c50;--accent:#cf5976;--accent-ink:#da8197;--accent-soft:#3c2027;--on-ink:#181113;--btn-bg:#cf5976;--btn-bg-hover:#d87990;--map-bg:#251d1f;--attr-bg:rgba(31, 25, 26, 0.88);--h-font:'Palatino Linotype', 'Book Antiqua', Georgia, serif;--h-tracking:0;--radius-sm:2px;--radius:2px;--radius-lg:6px;}</style>
+  <meta name="page-type" content="place">
+  <meta name="page-kind" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#e9e2d6">
+  <meta name="description" content="Аю Coffee в Казани, ул. Баумана, 26, Казань. Телефон +7 (960) 060-18-98. Режим работы: Пн-Вс: 08:00-00:00.">
+  <title>Аю Coffee, кофейня в Казани: адрес, часы работы и отзывы</title>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="coffee.css">
+  <style>:root{--bg:#e9e2d6;--surface:#dfd8cc;--surface-2:#dcd8cf;--ink:#231f1b;--ink-soft:#46433f;--muted:#636260;--line:#cfc9be;--line-strong:#b6b0a7;--accent:#2c5877;--accent-ink:#ffffff;--accent-soft:#d2d1cb;--accent-text:#2c5877;--on-ink:#ffffff;--btn-bg:#2c5877;--btn-bg-hover:#264c66;--map-bg:#d6d0c5;--attr-bg:rgba(255,253,248,.88);--h-font:inherit;--h-tracking:0;--radius-sm:0px;--radius:2px;--radius-lg:2px;}</style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,352 +41,394 @@
 }
   </script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+
   <div class="demo-bar" role="note"><strong>Демо-концепт.</strong> Не официальный сайт кофейни. Удалим по первой просьбе.</div>
 
-  <header class="top">
-    <div class="wrap top-inner">
-      <div class="brand">
-        <p class="brand-name">Аю Coffee</p>
-        <p class="brand-city">Казань</p>
-      </div>
-      <nav class="top-nav" aria-label="Разделы страницы">
-        <a href="#services">Меню и цены</a>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top">
+        <span class="brand-name">Аю Coffee</span>
+        <span class="brand-city">Казань</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#menu">Меню</a>
         <a href="#photos">Фото</a>
         <a href="#reviews">Отзывы</a>
-        <a href="#contacts">Контакты</a>
+        <a href="#visit">Как добраться</a>
       </nav>
-      
-      <a class="top-phone" href="tel:+79600601898">
+      <div class="head-actions">
+        <a class="head-phone" href="tel:+79600601898">+7 (960) 060-18-98</a>
+        <a class="btn btn-primary head-cta" href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+          <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+        </a>
+      </div>
+      <a class="head-phone-mobile" href="tel:+79600601898" aria-label="Позвонить по телефону +7 (960) 060-18-98">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-        <span>+7 (960) 060-18-98</span>
       </a>
-      
     </div>
   </header>
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        
-        <p class="chip">
-          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-          <span>★ 5,0 · 102 отзыва</span>
-        </p>
-        
-        <h1>Аю Coffee — кофейня в Казани</h1>
-        <p class="lead">Режим работы: Пн–Вс: 08:00–00:00. Телефон +7 (960) 060-18-98.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="tel:+79600601898">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-            Позвонить: +7 (960) 060-18-98</a>
-          <a class="btn btn-ghost" href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Маршрут</a>
+  <main id="main">
+    <section class="hero" data-enter aria-labelledby="hero-h">
+      
+      <figure class="hero-photo">
+        <img src="img/01.jpg" alt="Кофейня «Аю Coffee», Казань — фото 1" fetchpriority="high" decoding="async">
+      </figure>
+      
+      <div class="wrap hero-body">
+        <div class="hero-main">
+          <h1 id="hero-h">Аю Coffee: кофейня в Казани</h1>
+          <p class="hero-lead">ул. Баумана, 26</p>
         </div>
-        <ul class="hero-meta">
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span>ул. Баумана, 26, Казань</span>
-          </li>
+        <div class="hero-aside">
           
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-            <span>Пн–Вс: 08:00–00:00</span>
-          </li>
+          <p class="hero-rating">
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <strong>5,0</strong>
+            <span>102 отзыва</span>
+          </p>
+          
+          <a class="btn btn-primary hero-cta" href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" data-place="visit" aria-labelledby="visit-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="visit-h">Как нас найти</h2>
+        </div>
+        <p class="type-moment"><a href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">ул. Баумана, 26</a></p>
+        <div class="visit-grid">
+          <div class="visit-panel">
+            <div class="visit-row">
+              <span class="t-label">Адрес</span>
+              <address class="visit-address">ул. Баумана, 26, Казань</address>
+            </div>
+            <div class="visit-row">
+              <span class="t-label">Часы работы</span>
+              <ul class="hours-list">
+                <li>Пн-Вс: 08:00-00:00</li>
+              </ul>
+            </div>
+            
+            <div class="visit-row">
+              <span class="t-label">Телефон</span>
+              <a class="visit-phone" href="tel:+79600601898">+7 (960) 060-18-98</a>
+            </div>
+            
+            <p class="visit-link-row">
+              <a class="link" href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">Маршрут на Яндекс Картах
+                <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+              </a>
+            </p>
+          </div>
+          
+          <div class="visit-map">
+            
+            <div class="map-card map-card--live" data-map data-lat="55.793786" data-lon="49.108367" data-zooms="16,17,18" data-radius="2" aria-label="Карта: Аю Coffee, ул. Баумана, 26, Казань">
+              <div class="map-canvas" data-canvas>
+                <div class="map-layer" data-layer></div>
+              </div>
+              <div class="map-ui">
+                <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
+                <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+              </div>
+              <a class="map-cta" href="https://yandex.ru/maps/org/61806988414/" target="_blank" rel="noopener">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Открыть на карте
+              </a>
+              <span class="map-attr">© 2ГИС</span>
+            </div>
+            <p class="map-hint">Карту можно листать: тяните пальцем или мышью, Масштаб меняется кнопками «+» и «−», колесом или двойным кликом.</p>
+            
+            
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section about" id="about" aria-labelledby="about-h">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2 id="about-h">О кофейне</h2>
+          <p class="about-text">Кофейня «Аю Coffee» находится по адресу ул. Баумана, 26, Казань, и работает ежедневно с 08:00 до 00:00. Здесь можно взять еду навынос. Телефон: +7 (960) 060-18-98.</p>
+          
+          <ul class="feature-list">
+            <li>Еда навынос</li>
+          </ul>
+          
+        </div>
+        
+        <figure class="about-photo photo-frame">
+          <img src="img/02.jpg" alt="Кофейня «Аю Coffee», Казань — фото 2" loading="lazy" decoding="async">
+        </figure>
+        
+      </div>
+    </section>
+    
+
+    
+    <section class="section menu-section" id="menu" aria-labelledby="menu-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <h2 id="menu-h">Меню и цены</h2>
+          <p class="section-note">1 позиция</p>
+        </div>
+        <ul class="menu-list">
+          
+          <li><span class="price-name">Кофейные напитки</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">185 ₽</span></li>
           
         </ul>
       </div>
-      
-      <figure class="hero-photo">
-        <img src="img/01.jpg" alt="Кофейня «Аю Coffee», Казань — фото 1" width="1200" height="900" fetchpriority="high">
-      </figure>
-      
-    </div>
-  </section>
+    </section>
+    
 
-  
-  <section class="section" id="photos">
-    <div class="wrap">
-      <p class="eyebrow">Фото</p>
-      <h2>Кофе и интерьер</h2>
-      <div class="gallery">
-        <img src="img/02.jpg" alt="Кофейня «Аю Coffee», Казань — фото 2" loading="lazy" width="800" height="600"><img src="img/03.jpg" alt="Кофейня «Аю Coffee», Казань — фото 3" loading="lazy" width="800" height="600"><img src="img/04.jpg" alt="Кофейня «Аю Coffee», Казань — фото 4" loading="lazy" width="800" height="600"><img src="img/05.jpg" alt="Кофейня «Аю Coffee», Казань — фото 5" loading="lazy" width="800" height="600"><img src="img/06.jpg" alt="Кофейня «Аю Coffee», Казань — фото 6" loading="lazy" width="800" height="600">
-      </div>
-      <p class="gallery-note">Фотографии кофейни.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="about">
-    <div class="wrap">
-      <p class="eyebrow">О кофейне</p>
-      <h2>Аю Coffee в Казани</h2>
-      <p class="about-text">Кофейня «Аю Coffee» находится по адресу ул. Баумана, 26, Казань, и работает ежедневно с 08:00 до 00:00. Здесь можно взять еду навынос. Телефон: +7 (960) 060-18-98.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="why">
-    <div class="wrap">
-      <p class="eyebrow">Особенности</p>
-      <h2>Что есть в кофейне</h2>
-      <ul class="points">
-        <li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Еда навынос</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="services">
-    <div class="wrap">
-      <p class="eyebrow">Меню</p>
-      <h2>Меню и цены</h2>
-      <ul class="price-list">
-        <li><span class="price-name">Кофейные напитки</span><span class="price-value">185 ₽</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="reviews">
-    <div class="wrap">
-      <div class="reviews-head">
-        <div>
-          <p class="eyebrow">Отзывы</p>
-          <h2>Что говорят гости</h2>
-          <div class="score-box">
-            <span class="score">5,0</span>
-            <span class="score-sub">102 отзыва</span>
-          </div>
+    
+    <section class="section photos" id="photos" aria-labelledby="photos-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="photos-h">Фото кофейни</h2>
         </div>
-        <a class="reviews-link" href="https://yandex.ru/maps/org/61806988414/" target="_blank" rel="noopener">Все отзывы</a>
-      </div>
-
-      <p class="section-lead">Гости хвалят вкусный кофе, чай и авторские напитки, приветливых бариста и уютную атмосферу. Отмечают удачное расположение на пешеходной улице рядом с метро, красивые виды на Кремль и подсказки персонала.</p>
-
-      
-      <ul class="review-grid">
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">АА</span>
-              <span class="review-name">Андрей А.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">4 июля 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Местечко просто прелестное. Выбор напитков хороший, айс-латте вышел на десять из десяти. Бариста — молодец, сделал всё как надо.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=X2fmt31XEVtbDCs813UlMbrkM9kdu9C" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">РЗ</span>
-              <span class="review-name">Регина З.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">5 июля 2025</span>
-            </span>
-          </div>
-          <p class="review-text">Уютная кофейня, чай и кофе вкусные. Сотрудник приветливый, с чувством юмора. Стоит на пешеходной улице, вечером там очень красиво, а рядом станция метро.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=f4sAGjfzOZer0LHjn9mT63xa7J5VGj" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">КП</span>
-              <span class="review-name">Константин П.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">1 мая 2025</span>
-            </span>
-          </div>
-          <p class="review-text">Небольшой стеклянный павильон: три столика внутри и деревянные снаружи. Кофе с собой вкусный, обслуживание дружелюбное — попутно рассказали пару интересных вещей о Казани.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=q0bFEG4-7Jgggj1tZoLMJowUPHN2mtg" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ЕШ</span>
-              <span class="review-name">Екатерина Ш.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">16 февраля 2025</span>
-            </span>
-          </div>
-          <p class="review-text">Тёплое и уютное место с посадочными местами: сидишь с кофе и смотришь на Кремль. Бариста отзывчивый, помог выбрать напиток и добавки. Выбор напитков и меню в целом обширный.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=LHHYNNq_NhGaWWE_m9NX95P9MmM71k0" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ГВ</span>
-              <span class="review-name">Глеб В.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">24 июня 2025</span>
-            </span>
-          </div>
-          <p class="review-text">Раф здесь вкусный, не перегретый и сочный, сиропы отличные — сочетание получилось необычное. Кофейня уютная, внимательная до мелочей, ещё и скидку сделали, приятно.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=4sYE3R5Ei8wFuGf3yUBJ0ivHThJo0S" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ЕК</span>
-              <span class="review-name">Елена К.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">19 февраля 2025</span>
-            </span>
-          </div>
-          <p class="review-text">Бариста молодчина: вкусный флэт уайт сделал меньше чем за минуту. Очень ценю места, где думают о скорости и при этом не теряют в качестве напитка.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=i5KpkSk0OhuY1IeaCBtdHkE3njy7Y2weD" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-      </ul>
-      
-    </div>
-  </section>
-  
-
-  <section class="section section-alt" id="contacts">
-    <div class="wrap">
-      <p class="eyebrow">Контакты</p>
-      <h2>Адрес, часы работы и телефон</h2>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <span class="contact-label">Адрес</span>
-          <p class="contact-value">ул. Баумана, 26, Казань</p>
-          <a class="contact-link" href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Часы работы</span>
-          <p class="contact-value">Пн–Вс: 08:00–00:00</p>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Телефон</span>
-          <p class="contact-value"><a href="tel:+79600601898">+7 (960) 060-18-98</a></p>
+        <div class="photo-wall photo-wall--quad">
           
-          <span class="contact-note">Позвоните — ответим на вопросы.</span>
+          <figure class="wall-item photo-frame">
+            <img src="img/03.jpg" alt="Кофейня «Аю Coffee», Казань — фото 3" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/04.jpg" alt="Кофейня «Аю Coffee», Казань — фото 4" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/05.jpg" alt="Кофейня «Аю Coffee», Казань — фото 5" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/06.jpg" alt="Кофейня «Аю Coffee», Казань — фото 6" loading="lazy" decoding="async">
+          </figure>
+          
         </div>
       </div>
-      
-      <div class="map-block">
-        <h3 class="map-title">Как нас найти</h3>
-        
-        <div class="map-card map-card--live" data-map data-lat="55.793786" data-lon="49.108367" data-zooms="16,17,18" data-radius="2" aria-label="Карта: Аю Coffee, ул. Баумана, 26, Казань">
-          <div class="map-canvas" data-canvas>
-            <div class="map-layer" data-layer></div>
+    </section>
+    
+
+    
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-h">
+      <div class="wrap">
+        <div class="reviews-head">
+          <div>
+            <h2 id="reviews-h">Отзывы гостей</h2>
+            <p class="reviews-summary">Гости хвалят вкусный кофе, чай и авторские напитки, приветливых бариста и уютную атмосферу. Отмечают удачное расположение на пешеходной улице рядом с метро, красивые виды на Кремль и подсказки персонала.</p>
           </div>
-          <div class="map-ui">
-            <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
-            <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+          <div class="rating-box">
+            
+            <span class="rating-num">5,0</span>
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <span class="rating-meta">102 отзыва на Яндекс Картах</span>
+            
+            
+            <a class="link rating-link" href="https://yandex.ru/maps/org/61806988414/" target="_blank" rel="noopener">Все отзывы
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
           </div>
-          <a class="map-cta" href="https://yandex.ru/maps/org/61806988414/" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Открыть на карте
+        </div>
+        <div class="review-grid">
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">АА</span>
+                <span class="review-name">Андрей А.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>4 июля 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Местечко просто прелестное. Выбор напитков хороший, айс-латте вышел на десять из десяти. Бариста, молодец, сделал всё как надо.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=X2fmt31XEVtbDCs813UlMbrkM9kdu9C" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">РЗ</span>
+                <span class="review-name">Регина З.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>5 июля 2025</time>
+              </span>
+            </header>
+            <p class="review-text">Уютная кофейня, чай и кофе вкусные. Сотрудник приветливый, с чувством юмора. Стоит на пешеходной улице, вечером там очень красиво, а рядом станция метро.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=f4sAGjfzOZer0LHjn9mT63xa7J5VGj" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">КП</span>
+                <span class="review-name">Константин П.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>1 мая 2025</time>
+              </span>
+            </header>
+            <p class="review-text">Небольшой стеклянный павильон: три столика внутри и деревянные снаружи. Кофе с собой вкусный, обслуживание дружелюбное, попутно рассказали пару интересных вещей о Казани.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=q0bFEG4-7Jgggj1tZoLMJowUPHN2mtg" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ЕШ</span>
+                <span class="review-name">Екатерина Ш.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>16 февраля 2025</time>
+              </span>
+            </header>
+            <p class="review-text">Тёплое и уютное место с посадочными местами: сидишь с кофе и смотришь на Кремль. Бариста отзывчивый, помог выбрать напиток и добавки. Выбор напитков и меню в целом обширный.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=LHHYNNq_NhGaWWE_m9NX95P9MmM71k0" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ГВ</span>
+                <span class="review-name">Глеб В.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>24 июня 2025</time>
+              </span>
+            </header>
+            <p class="review-text">Раф здесь вкусный, не перегретый и сочный, сиропы отличные, сочетание получилось необычное. Кофейня уютная, внимательная до мелочей, ещё и скидку сделали, приятно.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=4sYE3R5Ei8wFuGf3yUBJ0ivHThJo0S" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ЕК</span>
+                <span class="review-name">Елена К.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>19 февраля 2025</time>
+              </span>
+            </header>
+            <p class="review-text">Бариста молодчина: вкусный флэт уайт сделал меньше чем за минуту. Очень ценю места, где думают о скорости и при этом не теряют в качестве напитка.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/61806988414/reviews/?reviews%5B0%5D=i5KpkSk0OhuY1IeaCBtdHkE3njy7Y2weD" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer class="site-foot" id="contacts">
+    <div class="wrap">
+      <div class="closing">
+        <div class="closing-copy">
+          <h2>Заходите на кофе</h2>
+          <p>Позвоните, если хотите уточнить детали: ответим на вопросы.</p>
+        </div>
+        <div class="closing-actions">
+          <a class="btn btn-primary btn-large" href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
           </a>
-          <span class="map-attr">© 2ГИС</span>
+          <a class="closing-phone" href="tel:+79600601898">+7 (960) 060-18-98</a>
         </div>
-        <p class="map-hint">Карту можно листать: тяните пальцем или мышью, масштаб — кнопками «+» и «−», колесом или двойным кликом.</p>
-        
-        
-        <p class="map-note">
-          <a href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </p>
       </div>
-      
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="cta-box">
-        <h2>Заходите на кофе</h2>
-        <p>Позвоните, если хотите уточнить детали — ответим на вопросы.</p>
-        <a class="btn btn-primary" href="tel:+79600601898">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-          Позвонить: +7 (960) 060-18-98</a>
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <p class="foot-name">Аю Coffee</p>
+          <p>Кофейня · Казань</p>
+          <p>ул. Баумана, 26, Казань</p>
+          <p><a href="tel:+79600601898">+7 (960) 060-18-98</a></p>
+        </div>
+        <div class="foot-col">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#menu">Меню и цены</a></li>
+            <li><a href="#about">О кофейне</a></li>
+            <li><a href="#photos">Фото</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#visit">Как добраться</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h3>Часы работы</h3>
+          <p>Пн-Вс: 08:00-00:00</p>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="wrap">
-      <p><strong>Аю Coffee</strong> · Казань · ул. Баумана, 26, Казань</p>
-      <p><a class="footer-phone" href="tel:+79600601898">+7 (960) 060-18-98</a></p>
-      <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
-      <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/61806988414/" target="_blank" rel="noopener">источник</a></p>
+      <div class="foot-legal">
+        <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
+        <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/61806988414/" target="_blank" rel="noopener">Яндекс Карты</a></p>
+      </div>
     </div>
   </footer>
 
-  <a class="float-call" href="tel:+79600601898" aria-label="Позвонить по телефону +7 (960) 060-18-98">
-    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-    Позвонить</a>
+  
+  <nav class="actionbar" aria-label="Быстрые действия">
+    <a class="btn btn-primary" href="https://yandex.ru/maps/?rtext=~55.793786,49.108367&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+    <a class="btn btn-quiet" href="tel:+79600601898" aria-label="Позвонить по телефону +7 (960) 060-18-98">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
+      Позвонить
+    </a>
+  </nav>
+  
+
   <script src="map.js" defer></script>
+  <script src="coffee.js" defer></script>
   <script src="links.js" defer></script>
 </body>
 </html>

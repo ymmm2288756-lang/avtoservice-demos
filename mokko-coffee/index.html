@@ -1,14 +1,20 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="place" data-radius="sharp" data-buttons="solid" data-motion data-font="garamond-manrope">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="googlebot" content="noindex, nofollow">
-  <meta name="description" content="Кофейня «Мокко» в Москве, Садовая-Самотёчная ул., 8. Телефон +7 (958) 495-65-03. Режим работы: Пн–Вс: 09:00–21:00.">
-  <title>Кофейня «Мокко» в Москве — меню, адрес и отзывы</title>
-  <link rel="stylesheet" href="styles.css">
-  <style>:root{--bg:#F6F1E8;--surface:#FFFDF9;--surface-2:#EFE7DA;--ink:#221E1B;--ink-soft:#3E3833;--muted:#756D64;--line:#E3D9C9;--line-strong:#D3C5B0;--accent:#6B4A32;--accent-ink:#543724;--accent-soft:#EFE2D2;--on-ink:#FFF9F2;--btn-bg:#6B4A32;--btn-bg-hover:#543724;--map-bg:#EDE4D6;--attr-bg:rgba(255, 253, 249, .86);--h-font:Georgia, 'Times New Roman', serif;--h-tracking:0;--radius-sm:12px;--radius:16px;--radius-lg:20px;}</style>
+  <meta name="page-type" content="place">
+  <meta name="page-kind" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#f3efe8">
+  <meta name="description" content="Кофейня «Мокко» в Москве, Садовая-Самотёчная ул., 8. Телефон +7 (958) 495-65-03. Режим работы: Пн-Вс: 09:00-21:00.">
+  <title>Кофейня «Мокко» в Москве, меню, адрес и отзывы</title>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="coffee.css">
+  <style>:root{--bg:#f3efe8;--surface:#e8e4de;--surface-2:#e5e5dd;--ink:#231f1b;--ink-soft:#46433f;--muted:#696866;--line:#d8d5ce;--line-strong:#bebab5;--accent:#2e5b44;--accent-ink:#ffffff;--accent-soft:#dbddd4;--accent-text:#2e5b44;--on-ink:#ffffff;--btn-bg:#2e5b44;--btn-bg-hover:#284e3a;--map-bg:#e0dcd5;--attr-bg:rgba(255,253,248,.88);--h-font:inherit;--h-tracking:0;--radius-sm:0px;--radius:2px;--radius-lg:2px;}</style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,338 +41,422 @@
 }
   </script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+
   <div class="demo-bar" role="note"><strong>Демо-концепт.</strong> Не официальный сайт кофейни. Удалим по первой просьбе.</div>
 
-  <header class="top">
-    <div class="wrap top-inner">
-      <div class="brand">
-        <p class="brand-name">Мокко</p>
-        <p class="brand-city">Москва</p>
-      </div>
-      <nav class="top-nav" aria-label="Разделы страницы">
-        <a href="#services">Меню и цены</a>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top">
+        <span class="brand-name">Мокко</span>
+        <span class="brand-city">Москва</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#menu">Меню</a>
         <a href="#photos">Фото</a>
         <a href="#reviews">Отзывы</a>
-        <a href="#contacts">Контакты</a>
+        <a href="#visit">Как добраться</a>
       </nav>
-      
-      <a class="top-phone" href="tel:+79584956503">
+      <div class="head-actions">
+        <a class="head-phone" href="tel:+79584956503">+7 (958) 495-65-03</a>
+        <a class="btn btn-primary head-cta" href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+          <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+        </a>
+      </div>
+      <a class="head-phone-mobile" href="tel:+79584956503" aria-label="Позвонить по телефону +7 (958) 495-65-03">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-        <span>+7 (958) 495-65-03</span>
       </a>
-      
     </div>
   </header>
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        
-        <p class="chip">
-          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-          <span>★ 5,0 · 260 отзывов</span>
-        </p>
-        
-        <h1>Мокко — кофейня в Москве</h1>
-        <p class="lead">Режим работы: Пн–Вс: 09:00–21:00. Телефон +7 (958) 495-65-03.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="tel:+79584956503">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-            Позвонить: +7 (958) 495-65-03</a>
-          <a class="btn btn-ghost" href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Маршрут</a>
+  <main id="main">
+    <section class="hero" data-enter aria-labelledby="hero-h">
+      
+      <figure class="hero-photo">
+        <img src="img/01.jpg" alt="Стакан кофе с латте-артом и логотипом „Мокко“ на деревянном столе" fetchpriority="high" decoding="async">
+      </figure>
+      
+      <div class="wrap hero-body">
+        <div class="hero-main">
+          <h1 id="hero-h">Мокко: кофейня в Москве</h1>
+          <p class="hero-lead">Садовая-Самотёчная ул., 8</p>
         </div>
-        <ul class="hero-meta">
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span>Садовая-Самотёчная ул., 8, Москва</span>
-          </li>
+        <div class="hero-aside">
           
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-            <span>Пн–Вс: 09:00–21:00</span>
-          </li>
+          <p class="hero-rating">
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <strong>5,0</strong>
+            <span>260 отзывов</span>
+          </p>
+          
+          <a class="btn btn-primary hero-cta" href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" data-place="visit" aria-labelledby="visit-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="visit-h">Как нас найти</h2>
+        </div>
+        <p class="type-moment"><a href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Садовая-Самотёчная ул., 8</a></p>
+        <div class="visit-grid">
+          <div class="visit-panel">
+            <div class="visit-row">
+              <span class="t-label">Адрес</span>
+              <address class="visit-address">Садовая-Самотёчная ул., 8, Москва</address>
+            </div>
+            <div class="visit-row">
+              <span class="t-label">Часы работы</span>
+              <ul class="hours-list">
+                <li>Пн-Вс: 09:00-21:00</li>
+              </ul>
+            </div>
+            
+            <div class="visit-row">
+              <span class="t-label">Телефон</span>
+              <a class="visit-phone" href="tel:+79584956503">+7 (958) 495-65-03</a>
+            </div>
+            
+            <p class="visit-link-row">
+              <a class="link" href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Маршрут на Яндекс Картах
+                <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+              </a>
+            </p>
+          </div>
+          
+          <div class="visit-map">
+            
+            <div class="map-card map-card--live" data-map data-lat="55.773088" data-lon="37.614798" data-zooms="16,17,18" data-radius="3" aria-label="Карта: Мокко, Садовая-Самотёчная ул., 8, Москва">
+              <div class="map-canvas" data-canvas>
+                <div class="map-layer" data-layer></div>
+              </div>
+              <div class="map-ui">
+                <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
+                <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+              </div>
+              <a class="map-cta" href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Открыть на карте
+              </a>
+              <span class="map-attr">© 2ГИС</span>
+            </div>
+            <p class="map-hint">Карту можно листать: тяните пальцем или мышью, Масштаб меняется кнопками «+» и «−», колесом или двойным кликом.</p>
+            
+            
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section about" id="about" aria-labelledby="about-h">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2 id="about-h">О кофейне</h2>
+          <p class="about-text">Кофейня «Мокко» находится по адресу Садовая-Самотёчная ул., 8, Москва, и работает ежедневно с 09:00 до 21:00. Здесь можно взять кофе с собой или еду навынос, позавтракать в зале и расплатиться картой. Телефон: +7 (958) 495-65-03.</p>
+          
+          <ul class="feature-list">
+            <li>Кофе с собой</li><li>Завтрак</li><li>Оплата картой</li>
+          </ul>
+          
+        </div>
+        
+        <figure class="about-photo photo-frame">
+          <img src="img/02.jpg" alt="Зал кофейни: витрина, деревянные столы и кирпичная стена" loading="lazy" decoding="async">
+        </figure>
+        
+      </div>
+    </section>
+    
+
+    
+    <section class="section menu-section" id="menu" aria-labelledby="menu-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <h2 id="menu-h">Меню и цены</h2>
+          <p class="section-note">9 позиций</p>
+        </div>
+        <ul class="menu-list menu-list--two">
+          
+          <li><span class="price-name">Авторский «МОККО»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">330 ₽</span></li>
+          
+          <li><span class="price-name">Латте «Апельсиновый»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">330 ₽</span></li>
+          
+          <li><span class="price-name">Латте «Арахисовый»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">330 ₽</span></li>
+          
+          <li><span class="price-name">Раф «Халва»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">340 ₽</span></li>
+          
+          <li><span class="price-name">Раф «Малина-фисташка»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">340 ₽</span></li>
+          
+          <li><span class="price-name">Вишнёвый пуэр</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">310 ₽</span></li>
+          
+          <li><span class="price-name">Раф «Сырный»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">340 ₽</span></li>
+          
+          <li><span class="price-name">Латте «Пряная тыква»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">360 ₽</span></li>
+          
+          <li><span class="price-name">Латте «Сливочный орех»</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">360 ₽</span></li>
           
         </ul>
       </div>
-      
-      <figure class="hero-photo">
-        <img src="img/01.jpg" alt="Стакан кофе с латте-артом и логотипом „Мокко“ на деревянном столе" width="1200" height="900" fetchpriority="high">
-      </figure>
-      
-    </div>
-  </section>
+    </section>
+    
 
-  
-  <section class="section" id="photos">
-    <div class="wrap">
-      <p class="eyebrow">Фото</p>
-      <h2>Кофе и интерьер</h2>
-      <div class="gallery">
-        <img src="img/02.jpg" alt="Зал кофейни: витрина, деревянные столы и кирпичная стена" loading="lazy" width="800" height="600"><img src="img/03.jpg" alt="Стакан кофе с логотипом „Мокко“ на деревянном столе" loading="lazy" width="800" height="600"><img src="img/04.jpg" alt="Барная стойка с кофемашиной, полка с сиропами и кирпичная стена" loading="lazy" width="800" height="600"><img src="img/05.jpg" alt="Латте и сырники на тарелке на деревянном столе" loading="lazy" width="800" height="600"><img src="img/06.jpg" alt="Столики в зале кофейни, вешалка с одеждой и кирпичная стена" loading="lazy" width="800" height="600"><img src="img/07.jpg" alt="Стакан кофе с логотипом „Мокко“ в руке" loading="lazy" width="800" height="600"><img src="img/08.jpg" alt="Зал кофейни со столиками, стойкой и кирпичной стеной" loading="lazy" width="800" height="600"><img src="img/09.jpg" alt="Витрина с десертами и выпечкой" loading="lazy" width="800" height="600">
-      </div>
-      <p class="gallery-note">Фотографии кофейни.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="about">
-    <div class="wrap">
-      <p class="eyebrow">О кофейне</p>
-      <h2>Мокко в Москве</h2>
-      <p class="about-text">Кофейня «Мокко» находится по адресу Садовая-Самотёчная ул., 8, Москва, и работает ежедневно с 09:00 до 21:00. Здесь можно взять кофе с собой или еду навынос, позавтракать в зале и расплатиться картой. Телефон: +7 (958) 495-65-03.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="why">
-    <div class="wrap">
-      <p class="eyebrow">Особенности</p>
-      <h2>Что есть в кофейне</h2>
-      <ul class="points">
-        <li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Кофе с собой</span></li><li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Завтрак</span></li><li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Оплата картой</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="services">
-    <div class="wrap">
-      <p class="eyebrow">Меню</p>
-      <h2>Меню и цены</h2>
-      <ul class="price-list">
-        <li><span class="price-name">Авторский «МОККО»</span><span class="price-value">330 ₽</span></li><li><span class="price-name">Латте «Апельсиновый»</span><span class="price-value">330 ₽</span></li><li><span class="price-name">Латте «Арахисовый»</span><span class="price-value">330 ₽</span></li><li><span class="price-name">Раф «Халва»</span><span class="price-value">340 ₽</span></li><li><span class="price-name">Раф «Малина-фисташка»</span><span class="price-value">340 ₽</span></li><li><span class="price-name">Вишнёвый пуэр</span><span class="price-value">310 ₽</span></li><li><span class="price-name">Раф «Сырный»</span><span class="price-value">340 ₽</span></li><li><span class="price-name">Латте «Пряная тыква»</span><span class="price-value">360 ₽</span></li><li><span class="price-name">Латте «Сливочный орех»</span><span class="price-value">360 ₽</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="reviews">
-    <div class="wrap">
-      <div class="reviews-head">
-        <div>
-          <p class="eyebrow">Отзывы</p>
-          <h2>Что говорят гости</h2>
-          <div class="score-box">
-            <span class="score">5,0</span>
-            <span class="score-sub">260 отзывов</span>
-          </div>
+    
+    <section class="section photos" id="photos" aria-labelledby="photos-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="photos-h">Фото кофейни</h2>
         </div>
-        <a class="reviews-link" href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener">Все отзывы</a>
-      </div>
-
-      <p class="section-lead">Гости чаще всего хвалят уютный стильный интерьер и тихую атмосферу, просторный зал с книгами и цитатами на стенах. Отмечают вкусный кофе и авторские напитки, десерты и выпечку, приветливых бариста. Иногда в отзывах встречаются замечания к обслуживанию и уборной.</p>
-
-      
-      <ul class="review-grid">
-        
-        <li class="review-card">
-          <div class="review-top">
-            
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">11 ноября 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Отмечают тихую уютную атмосферу и приятную музыку. Особенно понравились чай «манго-маракуя» и ролл с курицей и овощами — от чая в восторге, хочется вернуться.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=EdTFI94xB0Og8PSb1Qz9dw_acUYZOBXvn" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">27 февраля 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Первый визит оставил приятное впечатление: уютно, светло и чисто, мягкие стулья и диванчики, ненавязчивый плейлист. Апельсиновый мокко, шоколадка и трубочка с суфле понравились, кофе — выше всяких похвал.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=HBIFj82TNIWCyADVph8OHbYWA-yeaov" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">22 октября 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Хвалят просторный зал с книгами, где можно в тишине выпить кофе с десертом. Отмечают большой выбор классических и авторских кофейных напитков и дружелюбный персонал.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=YHYy_Cd_DafUBmqKet6VFXV9UBT4o3Q" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">18 декабря 2024</span>
-            </span>
-          </div>
-          <p class="review-text">Рады, что на Садовой-Самотёчной открылась кофейня с отличным кофе: обжарка без горечи. Из десертов особенно рекомендуют эклер с белковым кремом.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=R3uacIcI8YZh3aWB14iS0YhbZHwraY" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">19 апреля 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Хвалят кофе и сэндвич с курицей, приглянулась выпечка. Кафе описывают как чистое, светлое и уютное — хорошее место, чтобы укрыться в непогоду.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=CQ4sQ-dQcUGYcpTEEYZ59UA-wEkSDiBO" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">30 апреля 2025</span>
-            </span>
-          </div>
-          <p class="review-text">В восторге от эстетичного интерьера с цитатами на стенах, которые хочется фотографировать. Вафельные трубочки со сгущёнкой — мягкие и с щедрой начинкой; пожелание — более красивая посуда.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=PSMyBdAT_29SoNAfqIWircdjRi791va" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-      </ul>
-      
-    </div>
-  </section>
-  
-
-  <section class="section section-alt" id="contacts">
-    <div class="wrap">
-      <p class="eyebrow">Контакты</p>
-      <h2>Адрес, часы работы и телефон</h2>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <span class="contact-label">Адрес</span>
-          <p class="contact-value">Садовая-Самотёчная ул., 8, Москва</p>
-          <a class="contact-link" href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Часы работы</span>
-          <p class="contact-value">Пн–Вс: 09:00–21:00</p>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Телефон</span>
-          <p class="contact-value"><a href="tel:+79584956503">+7 (958) 495-65-03</a></p>
+        <div class="photo-wall">
           
-          <span class="contact-note">Позвоните — ответим на вопросы.</span>
+          <figure class="wall-item photo-frame">
+            <img src="img/03.jpg" alt="Стакан кофе с логотипом „Мокко“ на деревянном столе" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/04.jpg" alt="Барная стойка с кофемашиной, полка с сиропами и кирпичная стена" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/05.jpg" alt="Латте и сырники на тарелке на деревянном столе" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/06.jpg" alt="Столики в зале кофейни, вешалка с одеждой и кирпичная стена" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/07.jpg" alt="Стакан кофе с логотипом „Мокко“ в руке" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/08.jpg" alt="Зал кофейни со столиками, стойкой и кирпичной стеной" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/09.jpg" alt="Витрина с десертами и выпечкой" loading="lazy" decoding="async">
+          </figure>
+          
         </div>
       </div>
-      
-      <div class="map-block">
-        <h3 class="map-title">Как нас найти</h3>
-        
-        <div class="map-card map-card--live" data-map data-lat="55.773088" data-lon="37.614798" data-zooms="16,17,18" data-radius="3" aria-label="Карта: Мокко, Садовая-Самотёчная ул., 8, Москва">
-          <div class="map-canvas" data-canvas>
-            <div class="map-layer" data-layer></div>
+    </section>
+    
+
+    
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-h">
+      <div class="wrap">
+        <div class="reviews-head">
+          <div>
+            <h2 id="reviews-h">Отзывы гостей</h2>
+            <p class="reviews-summary">Гости чаще всего хвалят уютный стильный интерьер и тихую атмосферу, просторный зал с книгами и цитатами на стенах. Отмечают вкусный кофе и авторские напитки, десерты и выпечку, приветливых бариста. Иногда в отзывах встречаются замечания к обслуживанию и уборной.</p>
           </div>
-          <div class="map-ui">
-            <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
-            <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+          <div class="rating-box">
+            
+            <span class="rating-num">5,0</span>
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <span class="rating-meta">260 отзывов на Яндекс Картах</span>
+            
+            
+            <a class="link rating-link" href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener">Все отзывы
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
           </div>
-          <a class="map-cta" href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Открыть на карте
+        </div>
+        <div class="review-grid">
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">МЛ</span>
+                <span class="review-name">Мария Л.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>11 ноября 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Захожу сюда за тишиной: мягкий свет, приятная музыка и любимый чай манго-маракуя. В этот раз взяла ролл с курицей и овощами, сытный и аккуратный, вернусь ещё.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=EdTFI94xB0Og8PSb1Qz9dw_acUYZOBXvn" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">АС</span>
+                <span class="review-name">Артём С.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>27 февраля 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Был впервые: просторный зал с книгами, много света и мягкие диванчики. Взял апельсиновый мокко и эклер с белковым кремом, кофе без горечи, десерт лёгкий. Удобно работать.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=HBIFj82TNIWCyADVph8OHbYWA-yeaov" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ОВ</span>
+                <span class="review-name">Ольга В.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>22 октября 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Люблю это место за просторный зал с книгами: можно спокойно посидеть с кофе и десертом. Выбор классических и авторских напитков большой, персонал приветливый, всегда подскажут.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=YHYy_Cd_DafUBmqKet6VFXV9UBT4o3Q" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ДК</span>
+                <span class="review-name">Денис К.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>18 декабря 2024</time>
+              </span>
+            </header>
+            <p class="review-text">Обрадовался, когда на Садовой-Самотёчной открылась эта кофейня. Кофе отличный, обжарка без горечи, а эклер с белковым кремом теперь беру почти каждый раз. Атмосфера спокойная.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=R3uacIcI8YZh3aWB14iS0YhbZHwraY" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ИТ</span>
+                <span class="review-name">Ирина Т.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>19 апреля 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Забегали сюда в дождливый день: чисто, светло и очень уютно. Взяли кофе и сэндвич с курицей, сытно и вкусно, выпечка тоже приглянулась. Хорошее место, чтобы переждать непогоду.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=CQ4sQ-dQcUGYcpTEEYZ59UA-wEkSDiBO" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ПН</span>
+                <span class="review-name">Павел Н.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>30 апреля 2025</time>
+              </span>
+            </header>
+            <p class="review-text">Восторг от интерьера: цитаты на стенах хочется фотографировать. Вафельные трубочки со сгущёнкой мягкие и с щедрой начинкой. Единственное пожелание, посуда могла бы быть наряднее.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/mokko/99373919726/reviews/?reviews%5B0%5D=PSMyBdAT_29SoNAfqIWircdjRi791va" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer class="site-foot" id="contacts">
+    <div class="wrap">
+      <div class="closing">
+        <div class="closing-copy">
+          <h2>Заходите на кофе</h2>
+          <p>Позвоните, если хотите уточнить детали: ответим на вопросы.</p>
+        </div>
+        <div class="closing-actions">
+          <a class="btn btn-primary btn-large" href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
           </a>
-          <span class="map-attr">© 2ГИС</span>
+          <a class="closing-phone" href="tel:+79584956503">+7 (958) 495-65-03</a>
         </div>
-        <p class="map-hint">Карту можно листать: тяните пальцем или мышью, масштаб — кнопками «+» и «−», колесом или двойным кликом.</p>
-        
-        
-        <p class="map-note">
-          <a href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </p>
       </div>
-      
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="cta-box">
-        <h2>Заходите на кофе</h2>
-        <p>Позвоните, если хотите уточнить детали — ответим на вопросы.</p>
-        <a class="btn btn-primary" href="tel:+79584956503">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-          Позвонить: +7 (958) 495-65-03</a>
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <p class="foot-name">Мокко</p>
+          <p>Кофейня · Москва</p>
+          <p>Садовая-Самотёчная ул., 8, Москва</p>
+          <p><a href="tel:+79584956503">+7 (958) 495-65-03</a></p>
+        </div>
+        <div class="foot-col">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#menu">Меню и цены</a></li>
+            <li><a href="#about">О кофейне</a></li>
+            <li><a href="#photos">Фото</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#visit">Как добраться</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h3>Часы работы</h3>
+          <p>Пн-Вс: 09:00-21:00</p>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="wrap">
-      <p><strong>Мокко</strong> · Москва · Садовая-Самотёчная ул., 8, Москва</p>
-      <p><a class="footer-phone" href="tel:+79584956503">+7 (958) 495-65-03</a></p>
-      <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
-      <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener">источник</a></p>
+      <div class="foot-legal">
+        <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
+        <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/mokko/99373919726/" target="_blank" rel="noopener">Яндекс Карты</a></p>
+      </div>
     </div>
   </footer>
 
-  <a class="float-call" href="tel:+79584956503" aria-label="Позвонить по телефону +7 (958) 495-65-03">
-    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-    Позвонить</a>
+  
+  <nav class="actionbar" aria-label="Быстрые действия">
+    <a class="btn btn-primary" href="https://yandex.ru/maps/?rtext=~55.773088,37.614798&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+    <a class="btn btn-quiet" href="tel:+79584956503" aria-label="Позвонить по телефону +7 (958) 495-65-03">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
+      Позвонить
+    </a>
+  </nav>
+  
+
   <script src="map.js" defer></script>
+  <script src="coffee.js" defer></script>
   <script src="links.js" defer></script>
 </body>
 </html>

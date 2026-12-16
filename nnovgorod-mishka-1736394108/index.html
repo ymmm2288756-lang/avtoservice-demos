@@ -1,14 +1,20 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-type="place" data-radius="sharp" data-buttons="solid" data-motion data-font="literata-nunito">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="googlebot" content="noindex, nofollow">
-  <meta name="description" content="Мишка в Нижнем Новгороде, Большая Покровская ул., 2/1, Нижний Новгород. Телефон +7 (910) 793-54-54. Режим работы: Пн–Вс: 09:00–22:00.">
-  <title>Мишка — кофейня в Нижнем Новгороде: адрес, часы работы и отзывы</title>
-  <link rel="stylesheet" href="styles.css">
-  <style>:root{--bg:#ffffff;--surface:#FFFFFF;--surface-2:#f3e8e8;--ink:#231a1a;--ink-soft:#453636;--muted:#725f5f;--line:#e5d7d7;--line-strong:#d1bdbd;--accent:#234995;--accent-ink:#163574;--accent-soft:#dee6f7;--on-ink:#FFFFFF;--btn-bg:#234995;--btn-bg-hover:#163574;--map-bg:#ede3e3;--attr-bg:rgba(255, 255, 255, .86);--h-font:'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif;--h-tracking:0;--radius-sm:2px;--radius:2px;--radius-lg:6px;}</style>
+  <meta name="page-type" content="place">
+  <meta name="page-kind" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#e4e8e6">
+  <meta name="description" content="Мишка в Нижнем Новгороде, Большая Покровская ул., 2/1, Нижний Новгород. Телефон +7 (910) 793-54-54. Режим работы: Пн-Вс: 09:00-22:00.">
+  <title>Мишка, кофейня в Нижнем Новгороде: адрес, часы работы и отзывы</title>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="coffee.css">
+  <style>:root{--bg:#e4e8e6;--surface:#dadedc;--surface-2:#dadfda;--ink:#231f1b;--ink-soft:#46433f;--muted:#636260;--line:#cbcecd;--line-strong:#b2b5b3;--accent:#4f6238;--accent-ink:#ffffff;--accent-soft:#d2d8d1;--accent-text:#4f6238;--on-ink:#ffffff;--btn-bg:#4f6238;--btn-bg-hover:#445430;--map-bg:#d2d5d4;--attr-bg:rgba(255,253,248,.88);--h-font:inherit;--h-tracking:0;--radius-sm:0px;--radius:2px;--radius-lg:2px;}</style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,356 +41,416 @@
 }
   </script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+
   <div class="demo-bar" role="note"><strong>Демо-концепт.</strong> Не официальный сайт кофейни. Удалим по первой просьбе.</div>
 
-  <header class="top">
-    <div class="wrap top-inner">
-      <div class="brand">
-        <p class="brand-name">Мишка</p>
-        <p class="brand-city">Нижний Новгород</p>
-      </div>
-      <nav class="top-nav" aria-label="Разделы страницы">
-        <a href="#services">Меню и цены</a>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top">
+        <span class="brand-name">Мишка</span>
+        <span class="brand-city">Нижний Новгород</span>
+      </a>
+      <nav class="head-nav" aria-label="Разделы страницы">
+        <a href="#menu">Меню</a>
         <a href="#photos">Фото</a>
         <a href="#reviews">Отзывы</a>
-        <a href="#contacts">Контакты</a>
+        <a href="#visit">Как добраться</a>
       </nav>
-      
-      <a class="top-phone" href="tel:+79107935454">
+      <div class="head-actions">
+        <a class="head-phone" href="tel:+79107935454">+7 (910) 793-54-54</a>
+        <a class="btn btn-primary head-cta" href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+          <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+        </a>
+      </div>
+      <a class="head-phone-mobile" href="tel:+79107935454" aria-label="Позвонить по телефону +7 (910) 793-54-54">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-        <span>+7 (910) 793-54-54</span>
       </a>
-      
     </div>
   </header>
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        
-        <p class="chip">
-          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-          <span>★ 5,0 · 1048 отзывов</span>
-        </p>
-        
-        <h1>Мишка — кофейня в Нижнем Новгороде</h1>
-        <p class="lead">Режим работы: Пн–Вс: 09:00–22:00. Телефон +7 (910) 793-54-54.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="tel:+79107935454">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-            Позвонить: +7 (910) 793-54-54</a>
-          <a class="btn btn-ghost" href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Маршрут</a>
+  <main id="main">
+    <section class="hero" data-enter aria-labelledby="hero-h">
+      
+      <figure class="hero-photo">
+        <img src="img/01.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 1" fetchpriority="high" decoding="async">
+      </figure>
+      
+      <div class="wrap hero-body">
+        <div class="hero-main">
+          <h1 id="hero-h">Мишка: кофейня в Нижнем Новгороде</h1>
+          <p class="hero-lead">Большая Покровская ул., 2/1</p>
         </div>
-        <ul class="hero-meta">
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span>Большая Покровская ул., 2/1, Нижний Новгород</span>
-          </li>
+        <div class="hero-aside">
           
-          <li>
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-            <span>Пн–Вс: 09:00–22:00</span>
-          </li>
+          <p class="hero-rating">
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <strong>5,0</strong>
+            <span>1048 отзывов</span>
+          </p>
+          
+          <a class="btn btn-primary hero-cta" href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit" data-place="visit" aria-labelledby="visit-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="visit-h">Как нас найти</h2>
+        </div>
+        <p class="type-moment"><a href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Большая Покровская ул., 2/1</a></p>
+        <div class="visit-grid">
+          <div class="visit-panel">
+            <div class="visit-row">
+              <span class="t-label">Адрес</span>
+              <address class="visit-address">Большая Покровская ул., 2/1, Нижний Новгород</address>
+            </div>
+            <div class="visit-row">
+              <span class="t-label">Часы работы</span>
+              <ul class="hours-list">
+                <li>Пн-Вс: 09:00-22:00</li>
+              </ul>
+            </div>
+            
+            <div class="visit-row">
+              <span class="t-label">Телефон</span>
+              <a class="visit-phone" href="tel:+79107935454">+7 (910) 793-54-54</a>
+            </div>
+            
+            <p class="visit-link-row">
+              <a class="link" href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Маршрут на Яндекс Картах
+                <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+              </a>
+            </p>
+          </div>
+          
+          <div class="visit-map">
+            
+            <div class="map-card map-card--live" data-map data-lat="56.325634" data-lon="44.004339" data-zooms="16,17,18" data-radius="2" aria-label="Карта: Мишка, Большая Покровская ул., 2/1, Нижний Новгород">
+              <div class="map-canvas" data-canvas>
+                <div class="map-layer" data-layer></div>
+              </div>
+              <div class="map-ui">
+                <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
+                <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+              </div>
+              <a class="map-cta" href="https://yandex.ru/maps/org/1736394108/" target="_blank" rel="noopener">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Открыть на карте
+              </a>
+              <span class="map-attr">© 2ГИС</span>
+            </div>
+            <p class="map-hint">Карту можно листать: тяните пальцем или мышью, Масштаб меняется кнопками «+» и «−», колесом или двойным кликом.</p>
+            
+            
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section about" id="about" aria-labelledby="about-h">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2 id="about-h">О кофейне</h2>
+          <p class="about-text">Кофейня «Мишка» находится по адресу Большая Покровская ул., 2/1, Нижний Новгород, и работает ежедневно с 09:00 до 22:00. Здесь можно взять кофе с собой, оформить доставку продуктов и прийти с животными. Для гостей есть розетки, зарядка для телефона и подарочные сертификаты, телефон: +7 (910) 793-54-54.</p>
+          
+          <ul class="feature-list">
+            <li>Кофе с собой</li><li>Доставка продуктов</li><li>Подарочный сертификат</li>
+          </ul>
+          
+        </div>
+        
+        <figure class="about-photo photo-frame">
+          <img src="img/02.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 2" loading="lazy" decoding="async">
+        </figure>
+        
+      </div>
+    </section>
+    
+
+    
+    <section class="section menu-section" id="menu" aria-labelledby="menu-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <h2 id="menu-h">Меню и цены</h2>
+          <p class="section-note">12 позиций</p>
+        </div>
+        <ul class="menu-list menu-list--two">
+          
+          <li><span class="price-name">Торт на палочке (кейк-попс)</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">290 ₽</span></li>
+          
+          <li><span class="price-name">Трюфельная конфета</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">185 ₽</span></li>
+          
+          <li><span class="price-name">Десерт Три Шоколада</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">440 ₽</span></li>
+          
+          <li><span class="price-name">Сливочный Пломбир</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">440 ₽</span></li>
+          
+          <li><span class="price-name">Профитроль в матча-шоколаде</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">320 ₽</span></li>
+          
+          <li><span class="price-name">Профитроль классический</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">290 ₽</span></li>
+          
+          <li><span class="price-name">Профитроль с кракелюром</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">310 ₽</span></li>
+          
+          <li><span class="price-name">Профитроль с шоколадной глазурью</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">310 ₽</span></li>
+          
+          <li><span class="price-name">Фондан</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">290 ₽</span></li>
+          
+          <li><span class="price-name">Кулич</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">2990 ₽</span></li>
+          
+          <li><span class="price-name">Пасха</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">2190 ₽</span></li>
+          
+          <li><span class="price-name">Пасха в шоколаде</span><span class="menu-leader" aria-hidden="true"></span><span class="price-value">460 ₽</span></li>
           
         </ul>
       </div>
-      
-      <figure class="hero-photo">
-        <img src="img/01.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 1" width="1200" height="900" fetchpriority="high">
-      </figure>
-      
-    </div>
-  </section>
+    </section>
+    
 
-  
-  <section class="section" id="photos">
-    <div class="wrap">
-      <p class="eyebrow">Фото</p>
-      <h2>Кофе и интерьер</h2>
-      <div class="gallery">
-        <img src="img/02.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 2" loading="lazy" width="800" height="600"><img src="img/03.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 3" loading="lazy" width="800" height="600"><img src="img/04.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 4" loading="lazy" width="800" height="600"><img src="img/05.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 5" loading="lazy" width="800" height="600"><img src="img/06.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 6" loading="lazy" width="800" height="600">
-      </div>
-      <p class="gallery-note">Фотографии кофейни.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="about">
-    <div class="wrap">
-      <p class="eyebrow">О кофейне</p>
-      <h2>Мишка в Нижнем Новгороде</h2>
-      <p class="about-text">Кофейня «Мишка» находится по адресу Большая Покровская ул., 2/1, Нижний Новгород, и работает ежедневно с 09:00 до 22:00. Здесь можно взять кофе с собой, оформить доставку продуктов и прийти с животными. Для гостей есть розетки, зарядка для телефона и подарочные сертификаты, телефон: +7 (910) 793-54-54.</p>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="why">
-    <div class="wrap">
-      <p class="eyebrow">Особенности</p>
-      <h2>Что есть в кофейне</h2>
-      <ul class="points">
-        <li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Кофе с собой</span></li><li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Доставка продуктов</span></li><li>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-          <span>Подарочный сертификат</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section section-alt" id="services">
-    <div class="wrap">
-      <p class="eyebrow">Меню</p>
-      <h2>Меню и цены</h2>
-      <ul class="price-list">
-        <li><span class="price-name">Торт на палочке (кейк-попс)</span><span class="price-value">290 ₽</span></li><li><span class="price-name">Трюфельная конфета</span><span class="price-value">185 ₽</span></li><li><span class="price-name">Десерт Три Шоколада</span><span class="price-value">440 ₽</span></li><li><span class="price-name">Сливочный Пломбир</span><span class="price-value">440 ₽</span></li><li><span class="price-name">Профитроль в матча-шоколаде</span><span class="price-value">320 ₽</span></li><li><span class="price-name">Профитроль классический</span><span class="price-value">290 ₽</span></li><li><span class="price-name">Профитроль с кракелюром</span><span class="price-value">310 ₽</span></li><li><span class="price-name">Профитроль с шоколадной глазурью</span><span class="price-value">310 ₽</span></li><li><span class="price-name">Фондан</span><span class="price-value">290 ₽</span></li><li><span class="price-name">Кулич</span><span class="price-value">2990 ₽</span></li><li><span class="price-name">Пасха</span><span class="price-value">2190 ₽</span></li><li><span class="price-name">Пасха в шоколаде</span><span class="price-value">460 ₽</span></li>
-      </ul>
-    </div>
-  </section>
-  
-
-  
-  <section class="section" id="reviews">
-    <div class="wrap">
-      <div class="reviews-head">
-        <div>
-          <p class="eyebrow">Отзывы</p>
-          <h2>Что говорят гости</h2>
-          <div class="score-box">
-            <span class="score">5,0</span>
-            <span class="score-sub">1048 отзывов</span>
-          </div>
+    
+    <section class="section photos" id="photos" aria-labelledby="photos-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="photos-h">Фото кофейни</h2>
         </div>
-        <a class="reviews-link" href="https://yandex.ru/maps/org/1736394108/" target="_blank" rel="noopener">Все отзывы</a>
-      </div>
-
-      <p class="section-lead">Гости чаще всего хвалят профитроли с разными начинками и формат конструктора, когда начинку добавляют на месте. Отмечают уютную камерную атмосферу, свежие десерты и торты, а также приветливый персонал.</p>
-
-      
-      <ul class="review-grid">
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">РА</span>
-              <span class="review-name">Ринат А.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">7 ноября 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Помещение небольшое, столиков шесть, тесновато, но усесться можно. Перепробовали все виды профитролей — свежие и вкусные, больше всех понравился с кракелюром и солёной карамелью.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=0UiU-F6UHzYI8f1Kc_QPJeN_7hACPSJ" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ВЗ</span>
-              <span class="review-name">Вероника З.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">16 июля 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Крохотное помещение, и это скорее плюс. Всё, что взяла, понравилось: кофе, пирожное, капкейк. Отдельное спасибо за музыкальную подборку — редкая, не из общего плейлиста.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=UyE2ZmZLEnyImdO-O5IC3xeW3_rYws4-" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ЕП</span>
-              <span class="review-name">Егор П.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">19 сентября 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Зашли рядом с Кремлём без особых ожиданий и вышли в восторге. Профитроли с лавандой и чёрной смородиной, а также с клубникой — вкусно и тесто, и крем. Конструктор — интересная идея.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=5vYbYHHF-G_D_lAVIm__iMF3yaYW3D" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ЛШ</span>
-              <span class="review-name">Лилия Ш.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">13 июля 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Профитроли и начинки — то, за чем сюда стоит идти. Торты приятные, но без вау-эффекта, кофе хотелось бы понасыщеннее. Взяли с собой — упаковали аккуратно, всё довезли.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=zfaLXuvAtzUxCi9G1m7aC2ypYJH381P" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">ПВ</span>
-              <span class="review-name">Пётр В.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">29 июня 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Профитроли здесь — любовь: начинки много, тесто удачное. Мест внутри немного, зато можно взять с собой. Авторские чаи тоже хороши, а торт со сливочным пломбиром — отдельный восторг.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=t3QTcw-y8-LybIKEcyIt-VXFhDC0hGfw" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-        <li class="review-card">
-          <div class="review-top">
-            <span class="review-author">
-              <span class="review-avatar" aria-hidden="true">АК</span>
-              <span class="review-name">Алина К.</span>
-            </span>
-            <span class="review-meta">
-              <span class="review-rating">
-                <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.03 6.6.9-4.83 4.62 1.2 6.55L12 17.5l-5.87 3.1 1.2-6.55L2.5 9.43l6.6-.9L12 2.5z"/></svg>
-                5,0
-              </span>
-              <span class="review-date">29 июля 2026</span>
-            </span>
-          </div>
-          <p class="review-text">Выбираешь профитроль, потом начинку — и наполняют прямо на месте. Трещины в краклине меня совсем не смущают: заварной крем прекрасный, и видно натуральную ваниль.</p>
-          <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=X6b0_dDF7uHXSoSiJuFPYK1gc36ZgLR" target="_blank" rel="noopener">
-            <span class="review-source-dot" aria-hidden="true"></span>
-            Отзыв
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </li>
-        
-      </ul>
-      
-    </div>
-  </section>
-  
-
-  <section class="section section-alt" id="contacts">
-    <div class="wrap">
-      <p class="eyebrow">Контакты</p>
-      <h2>Адрес, часы работы и телефон</h2>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <span class="contact-label">Адрес</span>
-          <p class="contact-value">Большая Покровская ул., 2/1, Нижний Новгород</p>
-          <a class="contact-link" href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Часы работы</span>
-          <p class="contact-value">Пн–Вс: 09:00–22:00</p>
-        </div>
-        <div class="contact-card">
-          <span class="contact-label">Телефон</span>
-          <p class="contact-value"><a href="tel:+79107935454">+7 (910) 793-54-54</a></p>
+        <div class="photo-wall photo-wall--quad">
           
-          <span class="contact-note">Позвоните — ответим на вопросы.</span>
+          <figure class="wall-item photo-frame">
+            <img src="img/03.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 3" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/04.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 4" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/05.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 5" loading="lazy" decoding="async">
+          </figure>
+          
+          <figure class="wall-item photo-frame">
+            <img src="img/06.jpg" alt="Кофейня «Мишка», Нижний Новгород — фото 6" loading="lazy" decoding="async">
+          </figure>
+          
         </div>
       </div>
-      
-      <div class="map-block">
-        <h3 class="map-title">Как нас найти</h3>
-        
-        <div class="map-card map-card--live" data-map data-lat="56.325634" data-lon="44.004339" data-zooms="16,17,18" data-radius="2" aria-label="Карта: Мишка, Большая Покровская ул., 2/1, Нижний Новгород">
-          <div class="map-canvas" data-canvas>
-            <div class="map-layer" data-layer></div>
+    </section>
+    
+
+    
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-h">
+      <div class="wrap">
+        <div class="reviews-head">
+          <div>
+            <h2 id="reviews-h">Отзывы гостей</h2>
+            <p class="reviews-summary">Гости чаще всего хвалят профитроли с разными начинками и формат конструктора, когда начинку добавляют на месте. Отмечают уютную камерную атмосферу, свежие десерты и торты, а также приветливый персонал.</p>
           </div>
-          <div class="map-ui">
-            <button class="map-zoom" type="button" data-zoom="in" aria-label="Приблизить карту">+</button>
-            <button class="map-zoom" type="button" data-zoom="out" aria-label="Отдалить карту">−</button>
+          <div class="rating-box">
+            
+            <span class="rating-num">5,0</span>
+            <svg class="stars-svg" viewBox="0 0 92 16" fill="currentColor" aria-hidden="true"><path d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(19 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(38 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(57 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/><path transform="translate(76 0)" d="M8 1.2l2.1 4.25 4.7.68-3.4 3.32.8 4.68L8 11.9l-4.2 2.2.8-4.68L1.2 6.13l4.7-.68z"/></svg>
+            <span class="rating-meta">1048 отзывов на Яндекс Картах</span>
+            
+            
+            <a class="link rating-link" href="https://yandex.ru/maps/org/1736394108/" target="_blank" rel="noopener">Все отзывы
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
           </div>
-          <a class="map-cta" href="https://yandex.ru/maps/org/1736394108/" target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Открыть на карте
+        </div>
+        <div class="review-grid">
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">РА</span>
+                <span class="review-name">Ринат А.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>7 ноября 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Помещение небольшое, столиков шесть, тесновато, но усесться можно. Перепробовали все виды профитролей, свежие и вкусные, больше всех понравился с кракелюром и солёной карамелью.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=0UiU-F6UHzYI8f1Kc_QPJeN_7hACPSJ" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ВЗ</span>
+                <span class="review-name">Вероника З.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>16 июля 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Крохотное помещение, и это скорее плюс. Всё, что взяла, понравилось: кофе, пирожное, капкейк. Отдельное спасибо за музыкальную подборку, редкая, не из общего плейлиста.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=UyE2ZmZLEnyImdO-O5IC3xeW3_rYws4-" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ЕП</span>
+                <span class="review-name">Егор П.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>19 сентября 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Зашли рядом с Кремлём без особых ожиданий и вышли в восторге. Профитроли с лавандой и чёрной смородиной, а также с клубникой, вкусно и тесто, и крем. Конструктор, интересная идея.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=5vYbYHHF-G_D_lAVIm__iMF3yaYW3D" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ЛШ</span>
+                <span class="review-name">Лилия Ш.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>13 июля 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Профитроли и начинки, то, за чем сюда стоит идти. Торты приятные, но без вау-эффекта, кофе хотелось бы понасыщеннее. Взяли с собой, упаковали аккуратно, всё довезли.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=zfaLXuvAtzUxCi9G1m7aC2ypYJH381P" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">ПВ</span>
+                <span class="review-name">Пётр В.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>29 июня 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Профитроли здесь, любовь: начинки много, тесто удачное. Мест внутри немного, зато можно взять с собой. Авторские чаи тоже хороши, а торт со сливочным пломбиром, отдельный восторг.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=t3QTcw-y8-LybIKEcyIt-VXFhDC0hGfw" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+          <article class="review-card">
+            <header class="review-head">
+              
+              <span class="review-author">
+                <span class="review-avatar" aria-hidden="true">АК</span>
+                <span class="review-name">Алина К.</span>
+              </span>
+              
+              <span class="review-meta">
+                <span class="review-rating">★ 5,0</span>
+                <time>29 июля 2026</time>
+              </span>
+            </header>
+            <p class="review-text">Выбираешь профитроль, потом начинку, и наполняют прямо на месте. Трещины в краклине меня совсем не смущают: заварной крем прекрасный, и видно натуральную ваниль.</p>
+            
+            <a class="review-source" href="https://yandex.ru/maps/org/1736394108/reviews/?reviews%5B0%5D=X6b0_dDF7uHXSoSiJuFPYK1gc36ZgLR" target="_blank" rel="noopener">Отзыв на Яндекс Картах
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
+            </a>
+            
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer class="site-foot" id="contacts">
+    <div class="wrap">
+      <div class="closing">
+        <div class="closing-copy">
+          <h2>Заходите на кофе</h2>
+          <p>Позвоните, если хотите уточнить детали: ответим на вопросы.</p>
+        </div>
+        <div class="closing-actions">
+          <a class="btn btn-primary btn-large" href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут
+            <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg>
           </a>
-          <span class="map-attr">© 2ГИС</span>
+          <a class="closing-phone" href="tel:+79107935454">+7 (910) 793-54-54</a>
         </div>
-        <p class="map-hint">Карту можно листать: тяните пальцем или мышью, масштаб — кнопками «+» и «−», колесом или двойным кликом.</p>
-        
-        
-        <p class="map-note">
-          <a href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
-        </p>
       </div>
-      
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="cta-box">
-        <h2>Заходите на кофе</h2>
-        <p>Позвоните, если хотите уточнить детали — ответим на вопросы.</p>
-        <a class="btn btn-primary" href="tel:+79107935454">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-          Позвонить: +7 (910) 793-54-54</a>
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <p class="foot-name">Мишка</p>
+          <p>Кофейня · Нижний Новгород</p>
+          <p>Большая Покровская ул., 2/1, Нижний Новгород</p>
+          <p><a href="tel:+79107935454">+7 (910) 793-54-54</a></p>
+        </div>
+        <div class="foot-col">
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#menu">Меню и цены</a></li>
+            <li><a href="#about">О кофейне</a></li>
+            <li><a href="#photos">Фото</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#visit">Как добраться</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h3>Часы работы</h3>
+          <p>Пн-Вс: 09:00-22:00</p>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="wrap">
-      <p><strong>Мишка</strong> · Нижний Новгород · Большая Покровская ул., 2/1, Нижний Новгород</p>
-      <p><a class="footer-phone" href="tel:+79107935454">+7 (910) 793-54-54</a></p>
-      <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
-      <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/1736394108/" target="_blank" rel="noopener">источник</a></p>
+      <div class="foot-legal">
+        <p class="footer-note">Демо-концепт. Не официальный сайт кофейни. Удалим по первой просьбе.</p>
+        <p class="footer-note">© 2026 · Данные и фото: <a href="https://yandex.ru/maps/org/1736394108/" target="_blank" rel="noopener">Яндекс Карты</a></p>
+      </div>
     </div>
   </footer>
 
-  <a class="float-call" href="tel:+79107935454" aria-label="Позвонить по телефону +7 (910) 793-54-54">
-    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
-    Позвонить</a>
+  
+  <nav class="actionbar" aria-label="Быстрые действия">
+    <a class="btn btn-primary" href="https://yandex.ru/maps/?rtext=~56.325634,44.004339&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+    <a class="btn btn-quiet" href="tel:+79107935454" aria-label="Позвонить по телефону +7 (910) 793-54-54">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"/></svg>
+      Позвонить
+    </a>
+  </nav>
+  
+
   <script src="map.js" defer></script>
+  <script src="coffee.js" defer></script>
   <script src="links.js" defer></script>
 </body>
 </html>
